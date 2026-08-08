@@ -1,0 +1,1 @@
+Place your real QR image here and name it qr.png. Then update payment.html to use <img src="qr.png" alt="GENZIN UPI QR">.

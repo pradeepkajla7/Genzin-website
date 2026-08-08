@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>GENZIN — Register</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="navbar"><div class="nav"><a href="index.html" class="logo">GEN<span>ZIN</span></a><a class="back" href="tournaments.html">← Tournaments</a></div></header>
+<main class="page"><div class="heading"><small>GENZIN ESPORTS</small><h1>PLAYER <span>REGISTRATION</span></h1><p>Enter your tournament and player details.</p></div>
+<div class="form-box"><h2>Registration Details</h2>
+<form id="registerForm">
+<div class="group"><label>Tournament</label><select required><option>GENZIN Battle #01</option><option>GENZIN Night Cup</option><option>GENZIN Championship</option></select></div>
+<div class="two-columns"><div class="group"><label>Player Name</label><input required placeholder="Enter player name"></div><div class="group"><label>Free Fire UID</label><input required placeholder="Enter game UID"></div></div>
+<div class="two-columns"><div class="group"><label>WhatsApp Number</label><input required maxlength="10" placeholder="10-digit number"></div><div class="group"><label>In-Game Name</label><input required placeholder="Enter IGN"></div></div>
+<div class="group"><label>Team / Squad Name</label><input placeholder="Optional"></div>
+<button class="btn full" type="submit">CONTINUE TO PAYMENT</button>
+<div class="success" id="success"><h3>✓ Registration Details Saved</h3><p>Demo mode: continue to the payment page.</p><a class="btn" style="margin-top:15px" href="payment.html">GO TO PAYMENT</a></div>
+</form></div></main>
+<script>document.getElementById('registerForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('success').style.display='block';});</script>
+</body></html>

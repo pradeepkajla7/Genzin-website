@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>GENZIN — Payment</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="navbar"><div class="nav"><a href="index.html" class="logo">GEN<span>ZIN</span></a><a class="back" href="register.html">← Registration</a></div></header>
+<main class="page"><div class="heading"><small>GENZIN ESPORTS</small><h1>MAKE <span>PAYMENT</span></h1><p>Complete your entry payment and submit your transaction details.</p></div>
+<div class="payment-box">
+<div class="tournament-info"><small>Selected Tournament</small><h2>GENZIN Battle #01</h2><div class="amount">₹20</div></div>
+<section class="qr-section"><h3>Scan & Pay</h3><div class="qr-box"><div class="qr-placeholder">YOUR<br>QR CODE<br>HERE</div></div><div class="upi">UPI ID: <strong>yourupi@upi</strong></div></section>
+<div class="steps"><h3>How to Pay</h3><p>1. QR को अपने UPI app से scan करें।</p><p>2. Entry fee के बराबर payment करें।</p><p>3. Payment के बाद नीचे UTR/Transaction ID डालें।</p><p>4. Details verification के लिए submit करें।</p></div>
+<form id="paymentForm"><div class="group"><label>Player Name</label><input required placeholder="Registered player name"></div><div class="group"><label>WhatsApp Number</label><input required maxlength="10" placeholder="10-digit number"></div><div class="group"><label>UPI Transaction ID / UTR</label><input required placeholder="Enter transaction ID"></div><button class="btn full" type="submit">SUBMIT PAYMENT DETAILS</button><div class="success" id="success"><h3>✓ Details Submitted</h3><p>Demo mode: payment details are not stored on a server yet.</p></div></form>
+</div></main>
+<script>document.getElementById('paymentForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('success').style.display='block';});</script>
+<footer>© 2026 GENZIN — All Rights Reserved.</footer>
+</body></html>
